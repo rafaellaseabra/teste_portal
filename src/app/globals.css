@@ -1,26 +1,56 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.images-box {
+  padding: 20px;
+  border: 3px dashed #e7c9b0;
+  border-radius: 20px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.lugares-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /*Organiza as imagens*/
+  gap: 25px;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.lugares-images img {
+  width: 220px;
+  height: 170px;
+  object-fit: cover; /*Corta a imagem para caber no tamanho definido*/
+  border-radius: 10px;
+}
+
+.text-box {
+  max-width: 480px;
+}
+
+.titulo {
+  font-size: 55px;
+  font-weight: 800;
+  color: #d7b79e;
+  line-height: 40px;
+  margin-bottom: 20px;
+}
+
+.titulo span {
+  display: block;
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 10px;
+  color: #c0814a;
+}
+
+.text-box p {
+  font-size: 17px;
+  margin-bottom: 18px;
+  color: #444;
 }
